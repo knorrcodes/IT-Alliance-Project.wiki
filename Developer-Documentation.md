@@ -2,6 +2,7 @@
 
 A meeting with the client was held to discuss details about the project and plan the beginning steps of the process. 
 
-# January 30, 2020
+# February 27, 2020
 
-Type something here
+Installed GraphQL into the project to get/post/modify data from okta and a future database. To properly authenticate, we need to retrieve the auth token from the okta authentication server. A mock server was set up to verify that GraphQL is working properly. 
+
