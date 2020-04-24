@@ -7,3 +7,9 @@
 ### User:     cs483itallianceproject@gmail.com
 ### Password: Doodle6-Clothing
 ### adminToken Value: 000kIsZtL3qafZkMFgmEOmw8pRmQqD6LsEfu_v9h0h
+
+## mySQL
+### User: dbAdmin
+### Password: Doodle6-Clothing
+### User: basic
+### Password: 5dSbxzQ9n0SLiVWG
